@@ -1,0 +1,221 @@
+.quest-section {
+  background: linear-gradient(180deg, #DCFCE7 0%, #FFF8E7 100%);
+  border-bottom: var(--border-chunky);
+}
+
+.quest-board {
+  display: grid;
+  grid-template-columns: 0.95fr 1.35fr;
+  gap: 1.75rem;
+  align-items: stretch;
+}
+
+.quest-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.quest-node {
+  text-align: left;
+  padding: 1.05rem 1.15rem;
+  background: #FFFFFF;
+  border: var(--border-chunky);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-3d-sm);
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background-color 0.14s ease;
+}
+
+.quest-node:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 var(--navy);
+}
+
+.quest-node--active {
+  background: var(--gold);
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 var(--navy);
+}
+
+.quest-node__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.45rem;
+}
+
+.quest-chapter {
+  font-family: var(--font-pixel);
+  font-size: 0.54rem;
+  padding: 0.25rem 0.55rem;
+  border: 2px solid var(--navy);
+  border-radius: 6px;
+  color: var(--navy);
+}
+
+.quest-eta {
+  font-family: var(--font-pixel);
+  font-size: 0.54rem;
+  color: var(--navy-muted);
+}
+
+.quest-node__title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.25rem;
+}
+
+.quest-node__status {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--navy-muted);
+}
+
+/* Detail Card */
+.quest-detail-card {
+  background: var(--cream);
+  border: var(--border-chunky);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-3d-md);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.quest-detail__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+  margin-bottom: 1rem;
+}
+
+.quest-detail__badge {
+  font-family: var(--font-pixel);
+  font-size: 0.58rem;
+  padding: 0.38rem 0.7rem;
+  border: 2.5px solid var(--navy);
+  border-radius: 8px;
+  box-shadow: 2px 2px 0 var(--navy);
+}
+
+.quest-reward {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.92rem;
+  background: #FFFFFF;
+  padding: 0.3rem 0.75rem;
+  border: 2px solid var(--navy);
+  border-radius: var(--radius-pill);
+}
+
+.quest-detail__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.5vw, 2rem);
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.6rem;
+}
+
+.quest-detail__summary {
+  font-size: 1rem;
+  color: var(--navy-muted);
+  margin-bottom: 1.4rem;
+}
+
+.quest-progress-wrap {
+  margin-bottom: 1.5rem;
+}
+
+.quest-progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 0.45rem;
+}
+
+.quest-progress-pct {
+  font-family: var(--font-pixel);
+  font-size: 0.72rem;
+}
+
+.quest-progress-track {
+  height: 20px;
+  background: #FFFFFF;
+  border: 3px solid var(--navy);
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  padding: 2px;
+}
+
+.quest-progress-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  border-right: 2px solid var(--navy);
+}
+
+.quest-milestones {
+  background: #FFFFFF;
+  border: 2.5px solid var(--navy);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.quest-milestones h4 {
+  font-family: var(--font-pixel);
+  font-size: 0.62rem;
+  margin-bottom: 0.85rem;
+  color: var(--navy);
+}
+
+.quest-milestones ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.quest-milestones li {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.milestone-icon {
+  color: var(--green-deep);
+  flex-shrink: 0;
+}
+
+.quest-footer-row {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.quest-boost-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--navy-muted);
+}
+
+@media (max-width: 900px) {
+  .quest-board {
+    grid-template-columns: 1fr;
+  }
+}
