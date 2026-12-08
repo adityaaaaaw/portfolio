@@ -1,0 +1,68 @@
+.game-preview-section {
+  background: linear-gradient(180deg, #FFF8E7 0%, #B8E6FE 100%);
+  border-bottom: var(--border-chunky);
+}
+
+.arcade-promo-card {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 2rem;
+  align-items: center;
+  background: var(--cream);
+  border: var(--border-chunky);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-3d-lg);
+  padding: 1.75rem;
+}
+
+.arcade-promo-art {
+  border: 3.5px solid var(--navy);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 5px 5px 0 var(--navy);
+}
+
+.arcade-promo-svg {
+  width: 100%;
+  height: auto;
+}
+
+.arcade-promo-title {
+  font-family: var(--font-pixel);
+  font-size: clamp(1.4rem, 3vw, 2.1rem);
+  color: var(--navy);
+  margin-bottom: 0.75rem;
+}
+
+.arcade-promo-desc {
+  font-size: 1.02rem;
+  color: var(--navy-muted);
+  margin-bottom: 1.15rem;
+}
+
+.arcade-promo-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.4rem;
+}
+
+.arcade-promo-badges span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 0.35rem 0.75rem;
+  background: #FFFFFF;
+  border: 2px solid var(--navy);
+  border-radius: var(--radius-pill);
+}
+
+@media (max-width: 820px) {
+  .arcade-promo-card {
+    grid-template-columns: 1fr;
+    padding: 1.25rem;
+  }
+}

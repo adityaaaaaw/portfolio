@@ -10,7 +10,7 @@ const navLinks = [
   { label: 'Next Quest', href: '#next-quest' },
 ];
 
-export default function Navbar({ collectedCount = 0 }) {
+export default function Navbar({ collectedCount = 0, onPlayGame }) {
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -19,6 +19,14 @@ export default function Navbar({ collectedCount = 0 }) {
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  const handlePlayGameClick = (e) => {
+    if (onPlayGame) {
+      e.preventDefault();
+      setMobileOpen(false);
+      onPlayGame('/game');
+    }
+  };
 
   return (
     <header className={`hud-nav-wrap ${scrolled ? 'hud-nav-wrap--scrolled' : ''}`}>
@@ -44,6 +52,11 @@ export default function Navbar({ collectedCount = 0 }) {
               </a>
             </li>
           ))}
+          <li>
+            <a href="/game" className="hud-link hud-link--game" onClick={handlePlayGameClick}>
+              PLAY GAME
+            </a>
+          </li>
         </ul>
 
         <div className="hud-actions">
@@ -82,6 +95,13 @@ export default function Navbar({ collectedCount = 0 }) {
                 {link.label}
               </a>
             ))}
+            <a
+              href="/game"
+              className="hud-mobile-link hud-mobile-link--game"
+              onClick={handlePlayGameClick}
+            >
+              PLAY GAME
+            </a>
           </motion.div>
         )}
       </AnimatePresence>
